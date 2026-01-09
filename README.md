@@ -1,0 +1,2 @@
+# Interactive-web-application-with-crud-using-php-mysql
+This project involves developing an interactive web application using PHP and MySQL, focusing on implementing CRUD operations on a student database. CRUD operations enable users to create, view, update, and delete records efficiently in a structured and user-friendly way.These web applications by supporting effective and dynamic data management.
